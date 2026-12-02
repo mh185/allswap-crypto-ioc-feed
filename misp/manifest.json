@@ -1,0 +1,14 @@
+{
+  "8f4b2c1a-7e3d-4b9a-9c12-46a115a90001": {
+    "Orgc": {
+      "name": "AllSwap Security Labs",
+      "uuid": "8f4b2c1a-7e3d-4b9a-9c12-46a115a90000"
+    },
+    "tag_count": 3,
+    "info": "AllSwap Security Labs - Multi-Chain Sanctioned & Phishing Crypto Address IOC Feed (OFAC / Scam Pre-Flight Screening)",
+    "date": "2026-12-02",
+    "analysis": 2,
+    "threat_level_id": 2,
+    "timestamp": 1796180400
+  }
+}
